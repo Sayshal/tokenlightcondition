@@ -1,6 +1,6 @@
 # Token Light Condition
 
-![Token Light Condition Hero](https://wiki.3deathsaves.com/tokenlightcondition/hero.png)
+![Token Light Condition](https://wiki.3deathsaves.com/tokenlightcondition/banner.png)
 
 ![GitHub release](https://img.shields.io/github/v/release/Sayshal/tokenlightcondition?style=for-the-badge)
 ![GitHub Downloads (specific asset, all releases)](<https://img.shields.io/github/downloads/Sayshal/tokenlightcondition/module.zip?style=for-the-badge&logo=foundryvirtualtabletop&logoColor=white&logoSize=auto&label=Downloads%20(Total)&color=ff144f>)
@@ -19,6 +19,8 @@
 Token Light Condition automatically tracks each token's lighting condition (bright, dim, or dark) and applies a matching ActiveEffect. Works with ambient lights, token-emitted lights, walls, elevation, and global illumination.
 
 ---
+
+![Token Light Condition Hero](https://wiki.3deathsaves.com/tokenlightcondition/hero.png)
 
 ## Key Features
 
