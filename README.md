@@ -12,7 +12,7 @@
 ## Supporting The Module
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/sayshal)
-[![Discord](https://dcbadge.limes.pink/api/server/PzzUwU9gdz)](https://discord.gg/PzzUwU9gdz)
+[![Discord](https://dcbadge.limes.pink/api/server/PzzUwU9gdz)](https://3deathsaves.com/discord)
 
 ## Introduction
 
@@ -186,7 +186,7 @@ Whether you're running a gritty dungeon crawl where every torch matters or an ep
 ## Support & Community
 
 - **Report a bug or request a feature**: [3deathsaves.com/report](https://3deathsaves.com/report?module=tokenlightcondition)
-- **Discord**: [Join the community](https://discord.gg/PzzUwU9gdz)
+- **Discord**: [Join the community](https://3deathsaves.com/discord)
 - **Ko-fi**: [Support continued development](https://ko-fi.com/sayshal)
 
 ## License
